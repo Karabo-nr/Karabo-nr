@@ -1,8 +1,8 @@
 <p><img src="images/hero.svg" width="100%" alt="Karabo Nechivhangani. Software developer. Java, Spring Boot, React, TypeScript."></p>
 
-I'm a software developer in Gauteng, South Africa. I build full-stack software, and I run my own web studio.
+I'm a software developer in Gauteng, South Africa. I build and test full-stack software, including applications that use AI.
 
-**[LinkedIn](https://www.linkedin.com/in/karabo-nechivhangani-nr/)** &nbsp;·&nbsp; **[Email](mailto:karabonechivhangani@gmail.com)** &nbsp;·&nbsp; **[Point Nine Studio](https://pointninestudio.co.za)**
+**[LinkedIn](https://www.linkedin.com/in/karabo-nechivhangani-nr/)** &nbsp;·&nbsp; **[Email](mailto:karabonechivhangani@gmail.com)**
 
 <br>
 
@@ -16,16 +16,6 @@ A portal where music artists and managers track royalties, commission and statem
 
 <br>
 
-<a href="https://pointninestudio.co.za/work/"><img src="images/studio.webp" width="100%" alt="Five concept sites by Point Nine Studio: a bakery, a steel builder, a dentist, a butchery and a car workshop"></a>
-
-### [Point Nine Studio](https://pointninestudio.co.za)
-
-My web studio for South African businesses. The five sites above are concepts for made-up businesses, and you can [open and use each one](https://pointninestudio.co.za/work/).
-
-`Astro` `JavaScript` `Three.js` `GSAP`
-
-<br>
-
 <p><img src="images/clinical.webp" width="100%" alt="Example: the face says happy, but the words say negative"></p>
 
 ### Clinical intelligence prototype
@@ -35,6 +25,11 @@ My final-year project, passed with distinction. It alerts a therapist when a pat
 `Java` `Spring Boot` `React` `Python` `PyTorch`
 
 <br>
+
+## AI work so far
+
+- Fine-tuned DistilBERT and MobileNetV2 for my final-year project, and served them through Python APIs.
+- Built a study assistant with the Gemini API during my ICEP internship.
 
 ## What I work with
 
