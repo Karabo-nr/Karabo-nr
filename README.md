@@ -1,28 +1,56 @@
-<h1 align="center">Hi 👋, I'm Karabo Nechivhangani</h1>
-<h3 align="center">A passionate backend developer from South Africa</h3>
+<p><img src="images/hero.svg" width="100%" alt="Karabo Nechivhangani. Software developer. Java, Spring Boot, React, TypeScript."></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=karabo-nr&label=Profile%20views&color=0e75b6&style=flat" alt="karabo-nr" /> </p>
+I'm a software developer in Gauteng, South Africa. I build full-stack software, and I run my own web studio.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=karabo-nr" alt="karabo-nr" /></a> </p>
+**[LinkedIn](https://www.linkedin.com/in/karabo-nechivhangani-nr/)** &nbsp;·&nbsp; **[Email](mailto:karabonechivhangani@gmail.com)** &nbsp;·&nbsp; **[Point Nine Studio](https://pointninestudio.co.za)**
 
-- 🔭 I’m currently working on [We-mentor](https://github.com/ICEP-DEV/DigitalPlus.Web.git)
+<br>
 
-- 🌱 I’m currently learning **spring boot and react**
+<a href="https://sleeve-mauve.vercel.app"><img src="images/sleeve.webp" width="100%" alt="Sleeve's dashboard and a monthly statement on a phone, with example figures"></a>
 
-- 👯 I’m looking to collaborate on **spring boot projects and react applications**
+### [Sleeve](https://sleeve-mauve.vercel.app)
 
-- 💬 Ask me about **java**
+A portal where music artists and managers track royalties, commission and statements. It has 498 automated tests, and the demo uses example data.
 
-- 📫 How to reach me **karabonechivhangani@gmail.com**
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Playwright`
 
-- ⚡ Fun fact **I love playing call of duty mobile**
+<br>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/karabo nechivhangani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="karabo nechivhangani" height="30" width="40" /></a>
-</p>
+<a href="https://pointninestudio.co.za/work/"><img src="images/studio.webp" width="100%" alt="Five concept sites by Point Nine Studio: a bakery, a steel builder, a dentist, a butchery and a car workshop"></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+### [Point Nine Studio](https://pointninestudio.co.za)
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=karabo-nr&show_icons=true&locale=en&layout=compact" alt="karabo-nr" /></p>
+My web studio for South African businesses. The five sites above are concepts for made-up businesses, and you can [open and use each one](https://pointninestudio.co.za/work/).
+
+`Astro` `JavaScript` `Three.js` `GSAP`
+
+<br>
+
+<p><img src="images/clinical.webp" width="100%" alt="Example: the face says happy, but the words say negative"></p>
+
+### Clinical intelligence prototype
+
+My final-year project, passed with distinction. It alerts a therapist when a patient's face and words don't match. The language model reached 90.25% accuracy, against an 81.4% baseline, using public datasets only.
+
+`Java` `Spring Boot` `React` `Python` `PyTorch`
+
+<br>
+
+## What I work with
+
+<p><picture>
+  <source media="(max-width: 600px)" srcset="images/tools-phone.webp">
+  <img src="images/tools.webp" width="100%" alt="Java, Spring Boot, Python, C#, React, TypeScript, Next.js, Astro, PostgreSQL, Supabase, Playwright and PyTorch">
+</picture></p>
+
+I built Sleeve and the clinical prototype with Claude Code, an AI coding agent. I set the requirements, made the technical decisions, and reviewed and tested each phase. Their code is private.
+
+## Background
+
+- **Systems Development Intern, ICEP**, 2024 to 2025. Real-time messaging in C#, and an AI study assistant.
+- **Computer Science Tutor, Tshwane University of Technology**, 2025.
+- **Advanced Diploma in Computer Science**, Tshwane University of Technology, 2026.
+- **CompTIA A+ and Network+**, 2026.
+- **3rd place**, Limpopo Varsity Hackathon 2024.
+
+My current role and full history are on [LinkedIn](https://www.linkedin.com/in/karabo-nechivhangani-nr/).
